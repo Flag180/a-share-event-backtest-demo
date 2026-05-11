@@ -1,0 +1,5 @@
+case_id,event_date,anchor_name,anchor_code,anchor_move_pct,days_after_anchor_peak,candidate_name,candidate_code,signal_type,signal_passed,signal_price,market_activity_count,group_strength_score,confirm_date,confirm_level,confirm_price,peak_date,peak_price,exit_date,exit_price,fail_exit_date,fail_exit_price,target_multiple,note
+case_001,2024-01-15,Anchor A,DEMO-A,168.5,35,Candidate A,DEMO-001,event_signal,true,10.00,42,0.62,2024-01-17,2,10.80,2024-01-17,10.80,2024-01-19,9.35,2024-01-19,9.35,1.8,signal passed but did not confirm
+case_002,2024-03-04,Anchor B,DEMO-B,221.0,58,Candidate B,DEMO-002,event_signal,true,12.40,67,0.78,2024-03-07,4,15.20,2024-03-22,25.60,2024-03-27,21.80,2024-03-27,21.80,1.8,confirmed event sample
+case_003,2024-05-20,Anchor C,DEMO-C,142.0,44,Candidate C,DEMO-003,event_signal,true,8.60,55,0.66,2024-05-23,3,9.40,2024-06-06,13.20,2024-06-11,10.70,2024-05-27,8.05,1.8,filtered by anchor threshold
+case_004,2024-09-02,Anchor D,DEMO-D,265.0,72,Candidate D,DEMO-004,event_signal,true,9.90,74,0.84,2024-09-05,4,12.30,2024-09-24,22.80,2024-09-30,18.90,2024-09-30,18.90,1.8,confirmed event sample
